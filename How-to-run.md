@@ -10,7 +10,7 @@
       2. Connect your device to the PC
 1. Verify the list of devices and choose one
 ![image](https://github.com/user-attachments/assets/c881a246-0aa4-49b8-bf13-b1e711c748ba)
-1. Update server IP in `text_recognition_service.dart`
+1. Update server IP in `text_recognition_service.dart` and `main.dart`
 1. Navigate to `lib\main.dart` and run
 ![image](https://github.com/user-attachments/assets/4d679158-623e-4f08-84e3-5004a04affce)
 
